@@ -1,23 +1,23 @@
-Hey, I'm Kenneth James! 👋
+👋 Hey, I'm Kenneth James!
 
 <h3 align="center">
-Computer Engineer | Aspiring Cloud & DevOps Engineer ☁️
+💻 Computer Engineer | ☁️ Aspiring Cloud & DevOps Engineer
 </h3>
 
 <p align="center">
-<i>Building reliable systems. Automating infrastructure. Exploring the cloud.</i>
+<i>Building reliable systems · Automating infrastructure · Exploring the cloud</i>
 </p>
 
 <p align="center">
-<img src="YOUR_BANNER_IMAGE_URL" width="100%" alt="Cloud and DevOps banner"/>
+<img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1600&h=500&fit=crop" width="100%" alt="Cloud infrastructure and data center"/>
 </p>
 
 <p align="center">
 <a href="mailto:kennyjames237@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-blue?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-<a href="https://github.com/kennethjames237">
-<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
+<a href="https://github.com/Kennethjames237">
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
 
@@ -25,7 +25,7 @@ Computer Engineer | Aspiring Cloud & DevOps Engineer ☁️
 
 👨‍💻 Computer Science graduate and M.Sc. student in Computer Engineering at Politecnico di Torino 🇮🇹.
 
-🎓 Bachelor's degree in Computer Science from the University of Parma (101/110).
+🎓 Bachelor's degree in Computer Science from the University of Parma, graduated with 101/110.
 
 📚 Currently specialising in Computing and Network Infrastructure.
 
@@ -33,60 +33,81 @@ Computer Engineer | Aspiring Cloud & DevOps Engineer ☁️
 
 🚀 Interested in designing scalable infrastructure, automating workflows and building reliable software systems.
 
-🎯 My goal is to grow into a Cloud / DevOps Engineer, combining software development, system administration and infrastructure automation.
+🎯 My career goal is to become a Cloud / DevOps Engineer, combining software development, system administration and infrastructure automation.
 
 🌍 Languages: English 🇬🇧 | Italian 🇮🇹 | French 🇫🇷
 
-🎯 Current Learning Focus
+☁️ Cloud & Infrastructure
+
+<p align="center">
+<img src="https://cdn.mos.cms.futurecdn.net/5VA7N3LNc3X5YouueMMWP4.jpg" width="85%" alt="Modern blue-lit data center infrastructure"/>
+</p>
+
+My main areas of interest:
+
 ☁️ Cloud Computing & Cloud Infrastructure
 🐧 Linux & System Administration
-🐳 Docker & Containerization
+🐳 Containerization & Docker
 ⚙️ CI/CD & Automation
-🔧 Infrastructure as Code
-🌐 Computer Networks & Distributed Systems
+🔧 Infrastructure as Code (IaC)
+🌐 Networking & Distributed Systems
 🔐 Cloud Security & Infrastructure Monitoring
-🛠️ Technology Stack
+🎯 Current Learning Focus
+AWS & Azure Cloud Services
+Docker & Kubernetes
+Terraform & Infrastructure as Code
+GitHub Actions & CI/CD Pipelines
+Linux Administration & Bash Scripting
+Networking & Cloud Security
+🛠️ Tech Stack
 💻 Programming & Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,php,html,css,mysql"/>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,php,html,css,mysql&perline=9" alt="Programming languages and development technologies"/>
 </p>
 
 ☁️ Cloud & DevOps
 
-<p>
-<img src="https://skillicons.dev/icons?i=linux,docker,git,github,bash,aws,azure,terraform,ansible"/>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,terraform,ansible,githubactions,linux,bash&perline=9" alt="Cloud and DevOps technologies"/>
 </p>
 
-🌐 Tools & Infrastructure
+🔧 Tools & Infrastructure
 
-<p>
-<img src="https://skillicons.dev/icons?i=vscode,idea,vim,githubactions,nginx"/>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=vscode,git,github,nginx,idea,vim&perline=9" alt="Development tools and infrastructure"/>
 </p>
 
-Technologies shown here represent my areas of experience and learning; my proficiency varies.
+These technologies represent my existing skills and areas of active learning. My proficiency varies.
 
 🚀 Featured Projects
+🖥️ Computer Architecture Labs
 
-I'm continuously working on projects to strengthen my knowledge of software engineering, computer architecture, networking and infrastructure.
+Practical exercises involving RISC-V, ARM, Assembly programming and processor architecture.
 
-🔹 Computer Architecture Labs – RISC-V, ARM and Assembly programming.
+💻 Software Development
 
-🔹 Software Development – Programming projects and practical implementations.
+Programming projects focused on software engineering, algorithms and practical problem-solving.
 
-🔹 Cloud & DevOps Projects – Infrastructure automation, containers and deployment experiments.
+☁️ Cloud & DevOps Engineering
 
-More projects coming soon!
+Exploring infrastructure automation, containerization, CI/CD pipelines and cloud deployment.
+
+More projects and hands-on experiments coming soon!
 
 📊 GitHub Statistics
 
 <p align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kennethjames237&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-<img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=kennethjames237&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kennethjames237&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img
+    width="49%"
+    src="https://github-stats-extended.vercel.app/api?username=Kennethjames237&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="Kenneth's GitHub Statistics"
+  />
+  <img
+    width="49%"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Kennethjames237&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Kenneth's Most Used Languages"
+  />
 </p>
 
 🤝 Let's Connect!
@@ -97,7 +118,7 @@ I'm always interested in connecting with people passionate about Cloud Computing
 <a href="mailto:kennyjames237@gmail.com">
 <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-<a href="https://github.com/kennethjames237">
+<a href="https://github.com/Kennethjames237">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
