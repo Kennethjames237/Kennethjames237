@@ -1,26 +1,107 @@
-💫 About Me:
-👨‍💻 Computer Science Graduate | M.Sc. Student in Computer Engineering at Politecnico di Torino (POLITO)<br>
-🎓 Graduated in Computer Science from the University of Parma with a final grade of 101/110<br>
-📚 Currently pursuing a Master's degree in Computer Engineering, specialising in Computing and Network Infrastructure at Politecnico di Torino<br>
-💡 Passionate about software engineering, cloud computing, distributed systems, networking, and cybersecurity<br>
-🚀 Continuously learning, building projects, and exploring modern technologies to develop scalable and reliable software solutions<br>
+Hey, I'm Kenneth James! 👋
+
+<h3 align="center">
+Computer Engineer | Aspiring Cloud & DevOps Engineer ☁️
+</h3>
+
+<p align="center">
+<i>Building reliable systems. Automating infrastructure. Exploring the cloud.</i>
+</p>
+
+<p align="center">
+<img src="YOUR_BANNER_IMAGE_URL" width="100%" alt="Cloud and DevOps banner"/>
+</p>
+
+<p align="center">
+<a href="mailto:kennyjames237@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact%20Me-blue?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/kennethjames237">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
+</a>
+</p>
+
+💫 About Me
+
+👨‍💻 Computer Science graduate and M.Sc. student in Computer Engineering at Politecnico di Torino 🇮🇹.
+
+🎓 Bachelor's degree in Computer Science from the University of Parma (101/110).
+
+📚 Currently specialising in Computing and Network Infrastructure.
+
+☁️ Passionate about Cloud Computing, DevOps, Distributed Systems, Networking and Cybersecurity.
+
+🚀 Interested in designing scalable infrastructure, automating workflows and building reliable software systems.
+
+🎯 My goal is to grow into a Cloud / DevOps Engineer, combining software development, system administration and infrastructure automation.
+
 🌍 Languages: English 🇬🇧 | Italian 🇮🇹 | French 🇫🇷
 
+🎯 Current Learning Focus
+☁️ Cloud Computing & Cloud Infrastructure
+🐧 Linux & System Administration
+🐳 Docker & Containerization
+⚙️ CI/CD & Automation
+🔧 Infrastructure as Code
+🌐 Computer Networks & Distributed Systems
+🔐 Cloud Security & Infrastructure Monitoring
+🛠️ Technology Stack
+💻 Programming & Development
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kennyjames237@gmail.com) 
+<p>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,php,html,css,mysql"/>
+</p>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=plastic&logo=markdown&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=plastic&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=plastic&logo=jquery&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=kennethjames237&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=kennethjames237&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=kennethjames237&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+☁️ Cloud & DevOps
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+<p>
+<img src="https://skillicons.dev/icons?i=linux,docker,git,github,bash,aws,azure,terraform,ansible"/>
+</p>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=kennethjames237&limit=5&theme=dark&combine_all_yearly_contributions=true)
+🌐 Tools & Infrastructure
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p>
+<img src="https://skillicons.dev/icons?i=vscode,idea,vim,githubactions,nginx"/>
+</p>
+
+Technologies shown here represent my areas of experience and learning; my proficiency varies.
+
+🚀 Featured Projects
+
+I'm continuously working on projects to strengthen my knowledge of software engineering, computer architecture, networking and infrastructure.
+
+🔹 Computer Architecture Labs – RISC-V, ARM and Assembly programming.
+
+🔹 Software Development – Programming projects and practical implementations.
+
+🔹 Cloud & DevOps Projects – Infrastructure automation, containers and deployment experiments.
+
+More projects coming soon!
+
+📊 GitHub Statistics
+
+<p align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kennethjames237&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+<img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=kennethjames237&theme=tokyonight&hide_border=true"/>
+</p>
+
+<p align="center">
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kennethjames237&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
+
+🤝 Let's Connect!
+
+I'm always interested in connecting with people passionate about Cloud Computing, DevOps, Linux, Networking and Software Engineering.
+
+<p align="center">
+<a href="mailto:kennyjames237@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/kennethjames237">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+<p align="center">
+<i>Always learning. Always building. Always improving. 🚀</i>
+</p>
